@@ -102,3 +102,5 @@ $$\text{Target Position} = \text{Current Position} + \text{Delta Output} = 45.0^
 
 <img width="1563" height="531" alt="image" src="https://github.com/user-attachments/assets/61af384b-38f6-4f79-b2cb-2d735a7921ce" />
 Image taken from [Here](https://huggingface.co/spaces/lerobot/robot-folding#model-architecture)
+
+[1] Kim, K., et al. (2024). OpenVLA: An Open-Source Vision-Language-Action Model. arXiv preprint arXiv:2406.09246. (Stanford University, UC Berkeley).
