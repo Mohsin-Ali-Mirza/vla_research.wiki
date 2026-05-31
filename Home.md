@@ -1,0 +1,1 @@
+# Technical Report: Evaluation of Vision-Language-Action (VLA) Models for Simulation-to-Real (Sim-to-Real) Robotic Manipulation
