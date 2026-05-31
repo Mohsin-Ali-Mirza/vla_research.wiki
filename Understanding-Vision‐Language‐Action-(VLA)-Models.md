@@ -48,9 +48,10 @@ The network takes these inputs, processes them through cross-attention layers, a
 OpenVLA does not output raw floating-point positions. It treats robot movements exactly like text words.
 
 * **Discretization:** OpenVLA takes continuous values from $-1.0$ to $+1.0$ and slices them into **256 discrete "bins"** (tokens).
-* **The Output Shape:** It outputs **1 action step at a time**, predicting 7 discrete text-like tokens in a loop:
+* **The Output Shape:** It outputs **1 action step at a time**, predicting [7 discrete text-like tokens in a loop](https://huggingface.co/openvla/openvla-7b#:~:text=.github.io%2F-,Uses,pitch%2C%20yaw%2C%20gripper).):
 
 $$\text{Output Tokens} = [t_{\Delta x}, t_{\Delta y}, t_{\Delta z}, t_{\Delta \text{roll}}, t_{\Delta \text{pitch}}, t_{\Delta \text{yaw}}, t_{\text{gripper}}]$$
+
 
 
 
@@ -61,7 +62,7 @@ Instead of predicting one step, these models output an entire temporal trajector
 * **The Output Shape:** A continuous floating-point tensor of shape `[Batch, Chunk_Size, Action_Dim]`. For a bimanual model predicting a 1-second horizon at 30Hz, the shape is `[1, 30, 16]`.
 * **The Action Horizon:** This matrix contains 30 continuous command vectors lined up sequentially into the immediate future.
 
-Refer to https://huggingface.co/spaces/lerobot/robot-folding#real-time-chunking-rtc for better visuals
+Refer to this [page](https://huggingface.co/spaces/lerobot/robot-folding#real-time-chunking-rtc) for better visuals
 
 ---
 
@@ -100,4 +101,4 @@ $$\text{Target Position} = \text{Current Position} + \text{Delta Output} = 45.0^
 4. A local **PID (Proportional-Integral-Derivative) loop** embedded inside the motor hardware reads the error ($46.5&deg;$ - $45.0&deg;$ = $1.5&deg;$) and pumps an proportional pulse of **voltage** directly into the copper coils of the actuator, turning the joint gear physically until the internal optical encoder reads exactly $46.5&deg;$.
 
 <img width="1563" height="531" alt="image" src="https://github.com/user-attachments/assets/61af384b-38f6-4f79-b2cb-2d735a7921ce" />
-Taken from https://huggingface.co/spaces/lerobot/robot-folding#model-architecture
+Image taken from [Here](https://huggingface.co/spaces/lerobot/robot-folding#model-architecture)
