@@ -1,5 +1,19 @@
 # Technical Report: Evaluation of Vision-Language-Action (VLA) Models for Simulation-to-Real (Sim-to-Real) Robotic Manipulation
 
+| Core Track | Wiki Section |
+| :--- | :--- |
+| **Foundational & Contextual Knowledge** <br> *(Sections 1–4)* | [[1. Understanding Vision‐Language‐Action (VLA) Models]] |
+| | [[2. The Shared Ecosystem: Frameworks and Datasets]] |
+| | [[3. Taxonomy of Physical Robot Morphologies]] |
+| | [[4. Machine Learning Paradigms and Pitfalls]] |
+| **Evaluations & Experimental Findings** <br> *(Sections 5–6)* | [[5.1 Nvidia GR00T]] |
+| | [[5.2 OpenVLA]] |
+| | [[5.3 UnifoLM‐VLA]] |
+| | [[5.4 SmolVLA]] |
+| | [[5.5 OpenARM]] |
+| | [[6. Conclusions and Final Remarks]] |
+| **References** | [[7. References]] |
+
 ## Project Abstract
 
 This research evaluates four prominent Vision-Language-Action (VLA) models (**NVIDIA GR00T-N1.7, OpenVLA, UnifoLM-VLA, and SmolVLA**) across a spectrum of parameter sizes ($500\text{M}$ to $7\text{B}$).
